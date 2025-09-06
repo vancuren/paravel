@@ -1,0 +1,6 @@
+.paravel/
+__pycache__/
+*.pyc
+.env
+storage/
+*.sqlite3

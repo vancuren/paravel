@@ -1,0 +1,3 @@
+
+# Session and token guard placeholders
+class Guard: ...
